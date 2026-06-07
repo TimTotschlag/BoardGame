@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">BoardGame</string>
+    <string name="home_subtitle">Choose a game and start playing!</string>
+    <string name="start_game">Start Game</string>
+</resources>
